@@ -1,0 +1,15 @@
+# Data files
+*.csv
+*.xlsx
+*.db
+
+# Tableau files
+*.hyper
+*.twbx
+
+# Python
+__pycache__/
+*.pyc
+.env
+*.ipynb_checkpoints
+.DS_Store
