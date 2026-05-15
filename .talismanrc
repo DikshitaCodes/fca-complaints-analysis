@@ -1,4 +1,4 @@
 fileignoreconfig:
-- filename: sql/queries.sql
-  checksum: f90a4d4735b748ed318c9b363f60e063e40903c3a902c8752f7ee9e33edea75c
+- filename: README.md
+  checksum: 20f68c9dfdf1cd178b2cf30636990c83c1f2d953214c7e2ba55b6e561c55ac7c
 version: "1.0"
